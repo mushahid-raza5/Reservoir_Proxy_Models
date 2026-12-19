@@ -21,8 +21,8 @@ language:
 [![Live Demo](https://img.shields.io/badge/🤗%20HF%20Space-Live%20Demo-blue)](https://huggingface.co/spaces/mushahid-raza/reservoir-proxy-demo)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mushahid-raza5/Reservoir_Proxy_Models/blob/main/demo.ipynb)
 
-> **Replace months of reservoir simulation with millisecond ML inference.**
-> Given 6 geological and operational parameters, our models predict 22-year oil production, cumulative output, and reservoir pressure with R² > 0.94 across all targets.
+> **Replace hours of reservoir simulation with sub-second ML inference.**
+> Given 6 geological and operational parameters, our models predict 22-year oil production, cumulative output, and reservoir pressure, with R² up to 0.996 (cumulative oil, MLP and PINN).
 
 ---
 
