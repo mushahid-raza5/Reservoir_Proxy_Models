@@ -197,6 +197,11 @@ Violations are penalized with Huber loss (λ = 0.01), achieving 93% physical con
 Sabayna Ali · Gabe Horas · Morgan Klutzke · Mushahid Raza  
 Machine Learning 2 — University of Chicago, Spring 2026
 
+### My role (Mushahid Raza)
+- Built the Encoder-Decoder LSTM that predicts the full 22-year time series.
+- Worked with Morgan Klutzke on the PINN: as the team's petroleum engineer, I chose the physical constraints added to its loss (reservoir pressure above producer BHP under Darcy's Law, and below the injector BHP limit).
+- Maintain this repository and the Hugging Face models and live demo.
+
 ---
 
 ## Citation
